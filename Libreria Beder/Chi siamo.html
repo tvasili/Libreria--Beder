@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi siamo</title>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <style>
+    body {
+      background-color: #FFF0F5;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      color: #333;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .links {
+      height: 90px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #E1F5FE;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+      transition: 0.3s;
+      font-size: 16px;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover {
+      color: #9fa8da;
+    }
+
+    .signup-btn {
+      background-color: #ffd600;
+      color: #1a237e;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 50px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .signup-btn:hover {
+      background-color: #fff176;
+      transform: scale(1.05);
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 40px;
+      line-height: 1.8;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    h2 {
+      color: #1a237e;
+      border-left: 5px solid #f6b5e1;
+      padding: 10px 15px;
+      margin-top: 30px;
+      transition: background-color 0.3s, color 0.3s;
+      border-radius: 5px;
+    }
+
+    h2:hover,
+    h2:active {
+      background-color: rgb(240, 155, 224);
+      color: white;
+    }
+
+    table {
+      width: 100%;
+      max-width: 500px;
+      border: 1px solid #1a237e;
+      border-collapse: collapse;
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 20px 0;
+    }
+
+    td {
+      border: 1px solid #1a237e;
+      padding: 15px;
+      text-align: left;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f1f3f9;
+    }
+
+    footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      color: black;
+      background-color: #E1F5FE;
+
+    }
+
+    .floating-area {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .bubble {
+      position: absolute;
+      bottom: -100px;
+      background: rgba(129, 212, 250, 0.2);
+      border-radius: 50%;
+      animation: rise 10s infinite ease-in;
+    }
+
+    .floating-book {
+      position: absolute;
+      bottom: -100px;
+      font-size: 30px;
+      opacity: 0.4;
+      animation: floatUp 12s infinite linear;
+    }
+
+    @keyframes rise {
+      0% {
+        bottom: -100px;
+        transform: translateX(0);
+      }
+
+      50% {
+        transform: translateX(50px);
+      }
+
+      100% {
+        bottom: 110vh;
+        transform: translateX(-50px);
+      }
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.4;
+      }
+
+      90% {
+        opacity: 0.4;
+      }
+
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      img {
+        width: 90%;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="links">
+    <nav>
+      <a href="Library.html">Home</a>
+      <a href="Chi siamo.html">Chi siamo</a>
+      <a href="books.html">Libri</a>
+
+      <button class="signup-btn">Iscriviti</button>
+    </nav>
+  </div>
+  <div class="content">
+    <h2>A proposito della biblioteca</h2>
+    <p>La Biblioteca "Hëna e Plotë" (Bedër) è parte integrante dell'università. I ​​servizi bibliotecari sono svolti da
+      personale appositamente incaricato dall'università e sono accessibili solo a studenti e personale accademico. La
+      biblioteca si trova al piano terra dell'edificio universitario e occupa una superficie di 200 metri quadrati.
+      L'obiettivo della biblioteca è supportare le attività didattiche e accademiche sia del personale accademico che
+      degli studenti.
+
+      La biblioteca ha una capienza di 60 posti a sedere. La sala lettura è progettata in modo che gli studenti possano
+      utilizzarla sia per lo studio che per la ricerca.
+
+      La biblioteca di Bedër offre gli ambienti di studio, le risorse e il personale necessari per supportare il tuo
+      apprendimento durante il periodo universitario. La biblioteca si trova al piano terra dell'edificio principale e
+      offre risorse per tutte le materie insegnate all'università.</p>
+
+    <h2>Collezione della biblioteca</h2>
+    <p>La collezione ospitata in Biblioteca è destinata principalmente a soddisfare le esigenze di studenti e docenti
+      dei dipartimenti che fanno capo al Dipartimento di "Hëna e Plotë" (Bedër). La Biblioteca contiene libri e
+      pubblicazioni che coprono vari ambiti sociali, ma principalmente quelli su cui si concentrano le attività
+      dell'Università, come: Giurisprudenza, Scienze della Comunicazione, Filosofia, Letteratura inglese, Studi
+      islamici, Letteratura turca, Psicologia e Scienze della Formazione.
+
+      La nostra collezione bibliotecaria è arricchita da acquisti e donazioni. I libri da acquistare vengono selezionati
+      in base alle esigenze e alle richieste di studenti, personale amministrativo e accademico. Nell'ambito del
+      Dipartimento di Biblioteca e Documentazione, la biblioteca contiene 32.000 collezioni di materiali, di cui 30.000
+      libri a stampa e 2.000 risorse (riviste, periodici, riviste e audiovisive). Inoltre, la biblioteca fornisce
+      accesso a risorse elettroniche a un numero sempre crescente di libri elettronici tramite EBSCOhost 132.000,
+      riviste e banche dati.
+
+      La Biblioteca "Hëna e Plotë" (Bedër) fornisce un accesso online per la ricerca nel catalogo sia di libri che di
+      lavori di ricerca.</p>
+
+    <ul>
+      <li>Books (30.000 printed books)</li>
+      <li>References books</li>
+      <li>Databases (EBSCOhost)</li>
+    </ul>
+
+    <h2>Orari della Biblioteca</h2>
+    <table>
+      <tr>
+        <td><strong>Lunedì - Venerdì</strong></td>
+        <td>08:30 - 19:00</td>
+      </tr>
+      <tr>
+        <td><strong>Sabato</strong></td>
+        <td>09:00 - 15:00</td>
+      </tr>
+    </table>
+
+    <h2>Iscrizione - Prestito</h2>
+    <p>Gli studenti di corsi di laurea triennale, triennale e magistrale, nonché il personale accademico e
+      amministrativo sono membri della biblioteca. Possono prendere in prestito il materiale bibliotecario secondo le
+      regole stabilite. È richiesta una registrazione al momento della prima richiesta di accesso alla biblioteca. La
+      persona interessata deve comunicare al Servizio Prestiti Bibliotecari il numero di identificazione.
+
+      Ai ricercatori esterni all'università non vengono prestati libri, ma è consentito solo l'utilizzo e la fotocopia
+      del materiale presente in biblioteca. I lettori di questo gruppo sono pregati di compilare l'apposito modulo
+      presso il Servizio Prestiti.</p>
+    <footer>
+      &copy; Beder University College
+    </footer>
+  </div>
+
+  <div class="floating-area">
+
+    <div class="floating-book" style="left: 5%; animation-delay: 0s;">📖</div>
+    <div class="floating-book" style="left: 25%; animation-delay: 4s;">📚</div>
+    <div class="floating-book" style="left: 85%; animation-delay: 6s;">📖</div>
+
+    <div class="bubble" style="width: 40px; height: 40px; left: 15%; animation-duration: 8s;"></div>
+    <div class="bubble" style="width: 20px; height: 20px; left: 45%; animation-duration: 12s;"></div>
+    <div class="bubble" style="width: 60px; height: 60px; left: 75%; animation-duration: 10s;"></div>
+  </div>
+</body>
+
+</html>
